@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-07T12:27:40.062Z",
-  "source_revision": "6b6406ecd922c4127bc688e0b5122bbe395be0eb",
+  "generated_at": "2026-11-29T12:30:12.688Z",
+  "source_revision": "bba54857644f3d1d2328f978bcf58b66a6331319",
   "dropped": [
     {
       "number": 1812,
@@ -126,12 +126,6 @@
       "number": 1958,
       "title": "alexandria-next: reconcile provider transaction-index disagreements",
       "url": "https://github.com/wildcat-finance/skills/issues/1958",
-      "reason": "no milestone"
-    },
-    {
-      "number": 1967,
-      "title": "fiat-wish: run-exit refuses every locally registered runner, so no declared criterion can use one",
-      "url": "https://github.com/wildcat-finance/skills/issues/1967",
       "reason": "no milestone"
     },
     {
